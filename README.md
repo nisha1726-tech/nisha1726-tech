@@ -1,24 +1,192 @@
-<h1 align="center">Hi 👋, I'm Nisha Upadhyay</h1>
-<h3 align="center">CSE Undergrad 2026 | ServiceNow CSA & AWS Certified | Java, SQL | APIs, DSA | Built AI Multi-Agent & File Compression Systems | AI/ML + Backend Enthusiast | Seeking SDE roles to learn, build & contribute 🚀</h3>
+<div align="center">
 
-- 🌱 I’m currently learning **react.js**
+# ⚡ Nisha Upadhyay ⚡
 
-- 👨‍💻 All of my projects are available at [file:///C:/Users/neele/OneDrive/Desktop/portfolio-nisha/index.html](file:///C:/Users/neele/OneDrive/Desktop/portfolio-nisha/index.html)
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=AI+%2B+Backend+Developer;Java+%7C+Python+%7C+SQL;Building+Intelligent+Systems;Future+Software+Engineer+%F0%9F%9A%80;React.js+Learner" />
 
-- 📫 How to reach me **nishaupadhyay9959@gmail.com**
+<br>
 
-- 📄 Know about my experiences [file:///C:/Users/neele/OneDrive/Desktop/portfolio-nisha/index.html](file:///C:/Users/neele/OneDrive/Desktop/portfolio-nisha/index.html)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:6A00FF&height=200&section=header&text=Welcome%20to%20Nisha's%20Universe%20🚀&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/nisha upadhyay" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nisha upadhyay" height="30" width="40" /></a>
-<a href="https://instagram.com/nishuu17_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nishuu17_" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/nisha upadhyay" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="nisha upadhyay" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/nisha upadhyay" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="nisha upadhyay" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/nisha upadhyay" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="nisha upadhyay" height="30" width="40" /></a>
-</p>
+</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=nishatech1726&show_icons=true&locale=en&layout=compact" alt="nishatech1726" /></p>
+# 🌌 About Me
+
+```yaml
+Name: Nisha Upadhyay
+Role: CSE Undergraduate (2026)
+Focus:
+  - AI Systems
+  - Backend Development
+  - APIs
+  - Problem Solving
+  - Intelligent Applications
+
+Current Mission:
+  - Mastering React.js
+  - Improving DSA
+  - Building Scalable Systems
+  - Exploring AI Agents
+
+Status: Learning • Building • Growing 🚀
+```
+
+---
+
+# 🧠 NishaGPT Console
+
+```bash
+> Initializing NishaGPT...
+
+User: What does Nisha build?
+
+NishaGPT:
+✔ AI-powered systems
+✔ Backend applications
+✔ File compression systems
+✔ Intelligent multi-agent solutions
+✔ API-integrated platforms
+
+User: What drives her?
+
+NishaGPT:
+"Turning ideas into impactful software."
+```
+
+---
+
+# 🚀 Featured Projects
+
+<div align="center">
+
+| 🚀 Project | 💡 Description | 🛠 Tech |
+|---|---|---|
+| 🩺 **MedAgents – Multi-Agent Healthcare AI** | AI-powered healthcare assistant with symptom analysis, modular agents & TTS support | Python, APIs, Gradio |
+| 📦 **Lossless File Compression System** | Built Deflate-based compression using LZ77 + Huffman Coding | Java, Algorithms |
+| 🧬 **Cancer Detection ML System** | ML-based cancer prediction system presented at technical expo | ML, Python |
+| 🤖 **AI Agent Systems** | Exploring intelligent workflows & automation systems | AI, Prompt Engineering |
+
+</div>
+
+---
+
+# ⚙️ Tech Arsenal
+
+<div align="center">
+
+## 💻 Languages
+
+<img src="https://skillicons.dev/icons?i=java,python,javascript,html,css,sql" />
+
+---
+
+## ⚡ Frameworks & Libraries
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,bootstrap,angular" />
+
+---
+
+## ☁️ Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode,mysql" />
+
+</div>
+
+---
+
+# 📜 Certifications
+
+<div align="center">
+
+🏆 ServiceNow Certified System Administrator (CSA)  
+☁️ AWS Cloud Practitioner Essentials  
+💻 Data Structures & Algorithms – Infosys  
+📊 Power BI Projects – Infosys Springboard  
+
+</div>
+
+---
+
+# 🏅 Achievements
+
+✨ 2nd Place – Technical Paper Presentation (Metaverse)  
+✨ Built & Presented Cancer Detection System at Inter-College Expo  
+✨ NSS Volunteer & Technical Event Organizer  
+✨ Strong Academic Performance – **CGPA: 9.23**
+
+---
+
+# 📈 GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=nishatech1726&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishatech1726&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+
+<br><br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=nishatech1726&theme=tokyonight&hide_border=true&background=0D1117"/>
+
+</div>
+
+---
+
+# 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://linkedin.com">
+  <img src="https://skillicons.dev/icons?i=linkedin" height="50"/>
+</a>
+
+<a href="https://instagram.com/nishuu17_">
+  <img src="https://skillicons.dev/icons?i=instagram" height="50"/>
+</a>
+
+<a href="mailto:nishaupadhyay9959@gmail.com">
+  <img src="https://img.icons8.com/fluency/48/gmail-new.png" height="50"/>
+</a>
+
+<a href="https://github.com/nishatech1726">
+  <img src="https://skillicons.dev/icons?i=github" height="50"/>
+</a>
+
+</div>
+
+---
+
+# 💭 Developer Philosophy
+
+<div align="center">
+
+### ✨ “I love building systems that combine logic, intelligence, and usability.” ✨
+
+From AI-powered healthcare systems to algorithm-heavy applications,  
+I enjoy solving real-world problems through scalable and impactful software.
+
+</div>
+
+---
+
+# 🎯 Current Goals
+
+```diff
++ Become a strong Software Engineer
++ Master Full Stack Development
++ Build impactful AI-powered applications
++ Contribute to innovative tech teams
++ Keep learning & growing every day 🚀
+```
+
+---
+
+<div align="center">
+
+## ⚡ Thanks For Visiting ⚡
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A00FF,100:00F7FF&height=120&section=footer"/>
+
+</div>
