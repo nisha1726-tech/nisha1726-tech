@@ -117,22 +117,19 @@ NishaGPT:
 ✨ Strong Academic Performance – **CGPA: 9.23**
 
 ---
-
 # 📈 GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nishatech1726&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nisha1726&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishatech1726&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nisha1726&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
 
 <br><br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nishatech1726&theme=tokyonight&hide_border=true&background=0D1117"/>
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=nisha1726&theme=tokyonight&hide_border=true&background=0D1117"/>
 
 </div>
-
----
 
 # 🌐 Connect With Me
 
@@ -150,7 +147,7 @@ NishaGPT:
   <img src="https://img.icons8.com/fluency/48/gmail-new.png" height="50"/>
 </a>
 
-<a href="https://github.com/nishatech1726">
+  <a href="https://github.com/nisha1726">
   <img src="https://skillicons.dev/icons?i=github" height="50"/>
 </a>
 
